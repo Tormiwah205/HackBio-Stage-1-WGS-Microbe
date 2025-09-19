@@ -1,0 +1,15 @@
+NODE_1_length_261858_cov_51.103102	CP196566.1	100.000	11940	0	0	1	11940	2871274	2883213	0.0	22050	Listeria monocytogenes strain BL91/023 chromosome, complete genome
+NODE_1_length_261858_cov_51.103102	CP168832.1	100.000	11940	0	0	1	11940	2686053	2697992	0.0	22050	Listeria monocytogenes strain N23-0953 chromosome, complete genome
+NODE_1_length_261858_cov_51.103102	CP096157.1	100.000	11940	0	0	1	11940	1933065	1921126	0.0	22050	Listeria monocytogenes strain FSL F6-0366 (H7858) chromosome, complete genome
+NODE_1_length_261858_cov_51.103102	CP111150.1	100.000	11940	0	0	1	11940	2694086	2706025	0.0	22050	Listeria monocytogenes strain 19-02390 chromosome, complete genome
+NODE_1_length_261858_cov_51.103102	CP115044.1	100.000	11940	0	0	1	11940	2685515	2697454	0.0	22050	Listeria monocytogenes strain MKELm224_2022 chromosome, complete genome
+NODE_1_length_181741_cov_49.689237	CP196566.1	100.000	11940	0	0	1	11940	144234	132295	0.0	22050	Listeria monocytogenes strain BL91/023 chromosome, complete genome
+NODE_1_length_181741_cov_49.689237	CP096157.1	100.000	11940	0	0	1	11940	1751463	1763402	0.0	22050	Listeria monocytogenes strain FSL F6-0366 (H7858) chromosome, complete genome
+NODE_1_length_181741_cov_49.689237	CP110922.1	100.000	11940	0	0	1	11940	2954081	2942142	0.0	22050	Listeria monocytogenes strain 11-04869 chromosome, complete genome
+NODE_1_length_181741_cov_49.689237	CP111150.1	100.000	11940	0	0	1	11940	2875688	2863749	0.0	22050	Listeria monocytogenes strain 19-02390 chromosome, complete genome
+NODE_1_length_181741_cov_49.689237	CP115044.1	100.000	11940	0	0	1	11940	2867117	2855178	0.0	22050	Listeria monocytogenes strain MKELm224_2022 chromosome, complete genome
+NODE_1_length_412402_cov_41.092577	CP110922.1	99.992	11940	1	0	1	11940	1373758	1385697	0.0	22044	Listeria monocytogenes strain 11-04869 chromosome, complete genome
+NODE_1_length_412402_cov_41.092577	LR999861.1	99.992	11940	1	0	1	11940	1372797	1384736	0.0	22044	Listeria monocytogenes isolate QI0054 genome assembly, chromosome: 1
+NODE_1_length_412402_cov_41.092577	LR999860.1	99.992	11940	1	0	1	11940	1372805	1384744	0.0	22044	Listeria monocytogenes isolate QI0055 genome assembly, chromosome: 1
+NODE_1_length_412402_cov_41.092577	CP063383.1	99.992	11940	1	0	1	11940	1331493	1343432	0.0	22044	Listeria monocytogenes strain 18-04540 chromosome, complete genome
+NODE_1_length_412402_cov_41.092577	CP168855.1	99.916	11940	10	0	1	11940	1331515	1343454	0.0	21994	Listeria monocytogenes strain N24-0035 chromosome, complete genome
